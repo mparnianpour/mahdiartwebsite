@@ -1,9 +1,9 @@
 ---
 title: Untitled (Grey bowl)
 featured: false
-date: 2026-11-21
+date: 2026-11-29
 year: 2026
-image: /assets/img/works/untitled-grey-bowl-2026/7068c3463153.jpg
+image: /assets/img/works/untitled-grey-bowl-2026/021279aca268.jpg
 archive: untitled-grey-bowl-2026
 stages:
 - image: /assets/img/works/untitled-grey-bowl-2026/376c20e614c0.jpg
@@ -22,6 +22,10 @@ stages:
   date: 2026-11-21
   label: Red marks in the grey form
   note: 'Two days later the dark grey form has new marks: crimson strokes run along its upper edge and curve across its top, a red triangle sits below its centre, and pale pink, white, teal, blue, red and green marks are scattered across it.'
+- image: /assets/img/works/untitled-grey-bowl-2026/021279aca268.jpg
+  date: 2026-11-29
+  label: Navy and brown strokes
+  note: Eight days later dark navy and purple dashes sit in the grey band above the red marks, a brown stroke runs along the upper edge of the grey form, and a patch of brown and pale pink paint is added beside the red and green marks at its right.
 ---
 
-An unstretched canvas worked on in November 2026. The first photograph, on 14 November, shows a dark grey rounded form in the lower middle beneath an orange wash and a cluster of lilac, magenta and purple shapes, with a narrow column of marks down the right side. A digital image was projected over the canvas on 16 November. By 19 November green lines, small white marks and teal shapes had been added among the forms, and by 21 November crimson and red strokes, a red triangle and smaller coloured marks had been added across the grey form.
+An unstretched canvas worked on in November 2026. The first photograph, on 14 November, shows a dark grey rounded form in the lower middle beneath an orange wash and a cluster of lilac, magenta and purple shapes, with a narrow column of marks down the right side. A digital image was projected over the canvas on 16 November. By 19 November green lines, small white marks and teal shapes had been added among the forms, by 21 November crimson and red strokes, a red triangle and smaller coloured marks had been added across the grey form, and by 29 November dark navy and brown strokes had been added along its upper edge.
