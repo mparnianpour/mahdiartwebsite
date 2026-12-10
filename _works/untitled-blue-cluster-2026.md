@@ -3,7 +3,7 @@ title: Untitled (Blue cluster)
 featured: false
 date: 2026-08-16
 year: 2026
-image: /assets/img/works/untitled-blue-cluster-2026/0b957f581216.jpg
+image: /assets/img/works/untitled-blue-cluster-2026/023b5fd5f733.jpg
 archive: untitled-blue-cluster-2026
 stages:
 - image: /assets/img/works/untitled-blue-cluster-2026/95e8db4d951f.jpg
@@ -34,6 +34,10 @@ stages:
   date: 2026-08-16
   label: Red band
   note: The next afternoon red-brown and plum shapes are laid over the olive and ochre forms on the grey panel, mauve, tan and rust shapes are worked in among the blues, and a band of red, orange and rust brushwork with white runs along the bottom right of the sheet. Mahdi's face is at the foot of the photograph.
+- image: /assets/img/works/untitled-blue-cluster-2026/023b5fd5f733.jpg
+  date: 2026-12-10
+  label: Finished work, scanned
+  note: A flat, evenly lit scan of the finished sheet, made on 10 December, so the colours are truer than in the photographs. Compared with the photograph of 16 August, the forms are the same as far as the two can be compared, and the whole band of red, orange and yellow brushwork along the bottom can now be seen.
 ---
 
-An unstretched sheet photographed from 13 to 16 August 2026. It begins with blue strokes at the centre of a white sheet. Black, lilac and grey are added to the cluster the same evening, and over the next days a grey panel with white outlines is painted at the left, followed by a column of small marks, olive and ochre shapes, dark marks at the lower left, and finally red-brown and plum shapes and a band of red and orange brushwork along the bottom.
+An unstretched sheet photographed from 13 to 16 August 2026. It begins with blue strokes at the centre of a white sheet. Black, lilac and grey are added to the cluster the same evening, and over the next days a grey panel with white outlines is painted at the left, followed by a column of small marks, olive and ochre shapes, dark marks at the lower left, and finally red-brown and plum shapes and a band of red and orange brushwork along the bottom. A flat scan of the finished sheet, made on 10 December 2026, is the last stage.
