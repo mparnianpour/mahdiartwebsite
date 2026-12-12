@@ -1,8 +1,9 @@
 ---
 title: Untitled (Teal and lilac grounds)
-date: 2026-12-07
+featured: false
+date: 2026-12-12
 year: 2026
-image: /assets/img/works/untitled-teal-and-lilac-grounds-2026/9e7d700370b5.jpg
+image: /assets/img/works/untitled-teal-and-lilac-grounds-2026/81244fcd3738.jpg
 archive: untitled-teal-and-lilac-grounds-2026
 stages:
 - image: /assets/img/works/untitled-teal-and-lilac-grounds-2026/22f061f0698b.jpg
@@ -21,7 +22,10 @@ stages:
   date: 2026-12-07
   label: Pale rose form and bright marks
   note: The next day, in a photograph with a bright light on the centre of the sheet that washes out its colours there, the rounded form at the lower centre is pale rose with orange, yellow, dark brown, black and teal marks and a green line on it. Green and teal dashes lie across the striped blocks at the centre, a black dash, a teal dash and a small blue-grey mark are added at the lower left, and a yellow and white dot sits inside the red outline at the right.
-featured: false
+- image: /assets/img/works/untitled-teal-and-lilac-grounds-2026/81244fcd3738.jpg
+  date: 2026-12-12
+  label: Black spots and new marks
+  note: Later, with the sheet hung on the studio wall under a bright light that washes out the colours at the centre, a patch of ochre-brown wash covered in small black spots is added at the upper left. A cluster of dark red lines, teal-grey and brown blocks and a row of small black dots stands at the right end of the black strokes, with a thin dark line running right from it. Near the top centre a pale teal crescent, a curved black line and a few small teal and black marks are added, with a thin red mark above the red outline at the right. White dashes and blocks and a teal streak lie on the right side, over the maroon grid and the lilac block. In the lower middle there are dark red and pink marks with a yellow mark at the left, two clusters of yellow-ochre marks, white dashes, and a dark line with short ticks beside the rounded form.
 ---
 
-An unstretched sheet photographed on 1, 5, 6 and 7 December 2026. It begins pale, with loops of blue line above striped grey and white blocks at the centre. Four days later dense black brush strokes and lilac and maroon marks are added, then teal, blue-grey and rose washes, and in the last photograph a rounded form at the lower centre is pale rose with small bright marks.
+An unstretched sheet photographed on 1, 5, 6 and 7 December 2026, and again in a later photograph. It begins pale, with loops of blue line above striped grey and white blocks at the centre. Four days later dense black brush strokes and lilac and maroon marks are added, then teal, blue-grey and rose washes, and by 7 December a rounded form at the lower centre is pale rose with small bright marks. The latest photograph adds a patch of black spots on an ochre-brown wash at the upper left, a cluster of dark red lines at the left of centre, and further small marks across the sheet.
